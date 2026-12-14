@@ -1,0 +1,15 @@
+name: ArmorStandPoses
+version: 1.0.1
+main: com.chiwai.armorstandposes.ArmorStandPoses
+api-version: '26.3'
+description: Adds arms to armor stands and Bedrock-style pose cycling (sneak + right-click)
+author: ChiWai
+website: https://github.com/chiwai
+commands: {}
+permissions:
+  armorstandposes.use:
+    description: Allows using sneak+right-click to change armor stand poses
+    default: true
+  armorstandposes.admin:
+    description: Admin permission
+    default: op
